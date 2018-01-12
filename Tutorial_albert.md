@@ -8,10 +8,10 @@ Asse di legno a
 ![2](https://github.com/valentinatherrera/labmod17_ex2/blob/master/img/tutorial/assi_legno/a_2.jpg)
 ![3](https://github.com/valentinatherrera/labmod17_ex2/blob/master/img/tutorial/assi_legno/a_3.jpg)
 ![4](https://github.com/valentinatherrera/labmod17_ex2/blob/master/img/tutorial/assi_legno/a_4.jpg)
-![6](https://github.com/valentinatherrera/labmod17_ex2/blob/master/img/tutorial/assi_legno/a_6.jpg)
+![6](https://github.com/valentinatherrera/labmod17_ex2/blob/master/img/tutorial/assi_legno/a_6.JPG)
 
 	>Swift loop (per creare il bucco)
-![7](https://github.com/valentinatherrera/labmod17_ex2/blob/master/img/tutorial/assi_legno/a_7.jpg)
+![7](https://github.com/valentinatherrera/labmod17_ex2/blob/master/img/tutorial/assi_legno/a_7.JPG)
 ![8](https://github.com/valentinatherrera/labmod17_ex2/blob/master/img/tutorial/assi_legno/a_8.jpg)
 	
 		>Vertex (Dei buchi) 
